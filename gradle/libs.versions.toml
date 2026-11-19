@@ -22,7 +22,7 @@ androidxCustomview = "1.2.0"
 androidxDocumentfile = "1.1.0"
 androidxDrawerlayout = "1.2.0"
 androidxFragment = "1.9.1"
-androidxLifecycle = "2.11.0"
+androidxLifecycle = "2.11.1"
 androidxPreference = "1.2.1"
 androidxRecyclerview = "1.4.0"
 androidxRoom = "2.8.5"
@@ -34,7 +34,7 @@ desugar = "2.1.5"
 material = '1.14.0'
 
 # https://bouncycastle.org
-bouncycastle = "1.86"
+bouncycastle = "1.87"
 
 # https://junit.org/junit5/docs/current/user-guide/#overview
 #noinspection NewerVersionAvailable
