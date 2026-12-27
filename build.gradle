@@ -15,6 +15,6 @@ tasks.withType(Test).configureEach {
 
 ext {
     applicationId = "com.hardbacknutter.sshremote"
-    applicationVersionCode = 11
-    applicationVersionName = "1.6.0"
+    applicationVersionCode = 12
+    applicationVersionName = "1.7.0"
 }
