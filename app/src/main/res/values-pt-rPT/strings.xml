@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="lbl_edit_button">Editar botão</string>
+    <string name="lbl_edit_host">Editar anfitrião</string>
+    <string name="lbl_edit_command">Editar comando</string>
+
+    <!-- EditButtonFragment -->
+    <string name="lbl_button_label">Etiqueta</string>
+    <string name="lbl_host">Anfitrião</string>
+    <string name="lbl_command">Comando</string>
+
+    <!-- EditHostFragment -->
+    <string name="lbl_host_label">Etiqueta</string>
+    <string name="lbl_hostname_or_ip">Nome do anfitrião ou endereço IP</string>
+    <string name="lbl_port">Porta (a predefinição é 22)</string>
+    <string name="lbl_username">Nome de utilizador</string>
+    <string name="lbl_password">Palavra-passe</string>
+
+    <!-- EditCommandFragment -->
+    <string name="lbl_command_label">Etiqueta</string>
+    <string name="lbl_command_line">Linha de comando</string>
+    <string name="lbl_sudo">Executar com sudo</string>
+    <string name="lbl_sudo_use_user_password">sudo utiliza a palavra-passe do utilizador</string>
+    <string name="lbl_sudo_password">Palavra-passe do sudo</string>
+
+    <string name="action_save">Guardar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_undo">Anular</string>
+
+    <string name="action_export">Exportar</string>
+    <string name="action_import">Importar e substituir</string>
+    <string name="action_import_append">Importar e acrescentar</string>
+
+    <string name="button_not_set">(Não definido)</string>
+    <string name="lbl_clear">Limpar</string>
+
+    <string name="lbl_key_management">Gestão de chaves</string>
+    <string name="lbl_settings">Definições</string>
+    <string name="lbl_edit_button_order">Editar ordem dos botões</string>
+    <string name="lbl_create_debug_report">Criar relatório de depuração</string>
+    <string name="lbl_about">Acerca de</string>
+
+    <string name="lbl_total_nr_of_buttons">Número de botões</string>
+
+    <!-- [VERIFIED] -->
+    <string name="error_network_failed_try_again">Verifique a ligação e tente novamente</string>
+    <!-- [VERIFIED] -->
+    <string name="error_network_please_connect">Ligue-se à rede.</string>
+    <string name="error_unknown_host">Anfitrião desconhecido ou inacessível %s</string>
+    <string name="error_to_many_auth">Demasiadas tentativas de autenticação: %d</string>
+    <string name="error_export_failed">Falha na exportação</string>
+    <string name="error_import_failed">Falha na importação</string>
+    <string name="error_save_failed">Falha ao guardar</string>
+    <!-- Displayed in the command output section. -->
+    <string name="error_output_too_large">ERRO: Saída demasiado grande.</string>
+
+
+    <string name="lbl_confirm_button_position">Arraste e largue os botões na ordem pretendida.</string>
+    <string name="lbl_strict_host_key_checking">Verificação estrita da chave do anfitrião</string>
+
+    <string name="vertical">vertical</string>
+    <string name="horizontal">horizontal</string>
+
+    <!-- Preference Category -->
+    <string name="pc_ui">Interface do utilizador</string>
+    <string name="pc_ssh">SSH</string>
+
+    <string name="lbl_log_level">Nível de registo</string>
+    <string name="lbl_buttons_flow">Disposição dos botões</string>
+    <string name="toggle_output_wrap">Moldar o texto da saída</string>
+    <string name="warning_requires_restart">Reinicie a aplicação</string>
+
+    <string-array name="log_levels">
+        <item>Nenhum</item>
+        <item>Erros fatais</item>
+        <item>Erros</item>
+        <item>Avisos</item>
+        <item>Informações</item>
+        <item>Depuração</item>
+    </string-array>
+
+    <!-- ListPreference title: UI menu bar at the top of the screen. -->
+    <string name="pt_ui_screen_systembars_behavior">Menu superior</string>
+    <!-- ListPreference title: UI menu bar at the top of the screen.
+     Default behaviour is to scroll along with the rest of the screen.
+    -->
+    <string name="pt_screen_header_scroll">Deixar o menu deslizar ao percorrer o ecrã</string>
+    <!-- ListPreference title: UI menu bar at the top of the screen.
+         Stays fixed/visible while scrolling the screen. -->
+    <string name="pt_screen_header_fixed">Manter o menu fixo</string>
+    <string name="lbl_columns">Colunas</string>
+    <string name="lbl_rows">Linhas</string>
+    <string name="automatic">Automático</string>
+    <string name="manual">Manual</string>
+    <string name="button_span">Número de colunas dos botões</string>
+
+    <!-- ListPreference
+     Allow the top system-bar/toolbar and bottom system-bar to scroll or not
+    -->
+    <string-array name="pe_ui_screen_systembars">
+        <item>@string/pt_screen_header_scroll</item>
+        <item>@string/pt_screen_header_fixed</item>
+    </string-array>
+    <string-array name="pv_ui_screen_systembars">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
+
+</resources>
